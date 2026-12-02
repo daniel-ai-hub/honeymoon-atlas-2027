@@ -12,3 +12,14 @@
 .ticket-list a{font-size:.88rem;font-weight:650;text-underline-offset:.13em;display:inline-block}
 .local-ticket-title{padding-top:.4rem}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.fx-box{margin-top:1rem;background:#f9f6ec;border-radius:.65rem;border:1px solid #d5d2be;padding:.7rem .85rem}
+.fx-box h3{font-size:1.02rem;margin:0 0 .25rem;color:var(--ink)}
+.fx-lines{display:flex;flex-wrap:wrap;column-gap:1.2rem}
+.fx-lines p{margin:.15rem 0;font-size:.94rem}
+.fx-lines strong{margin-right:.25rem}
+.fx-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:.55rem;align-items:end;margin:.5rem 0}
+.fx-controls output{font-weight:800;color:#873e2b;align-self:end;padding:.38rem 0;overflow-wrap:anywhere}
+.fx-box #fx-source{font-size:.84rem}
+.ticket-twd{display:block;color:#365c4e;font-weight:700;font-size:.89rem;margin:-.1rem 0 .25rem}
+@media(max-width:550px){.fx-controls{grid-template-columns:1fr 1fr}.fx-controls output{grid-column:1/-1;padding:.05rem 0}}
