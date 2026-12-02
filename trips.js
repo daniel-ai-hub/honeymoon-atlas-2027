@@ -10,7 +10,7 @@ const trips=[
 '烏魯瓦圖｜完全留白｜漂浮早餐、按摩或下午茶；也是前幾天的雨備。',
 '返台｜DPS 出境｜預留塞車時間，再加國際線報到時間；不排跨區景點。']},
 {id:'maldives',n:'馬爾地夫',en:'Maldives',type:'海島放空',days:8,season:'1–4 月',cost:'13–25',flight:'20,000–32,000',room:'12,000–25,000',food:'全包多已含',route:'TPE · MLE · 同一座島 6 晚 · MLE · TPE',color:'#247b80',icon:'waves',pitch:'住同一座島，前兩晚沙灘屋，後四晚水上屋。',book:'同時比含稅全包價、雙人接送及換房條件；先確認國際航班與上島接駁，再付房費。',check:'水上飛機受日照、天氣與度假村安排限制；晚到可能須加住機場附近一晚。若要維持 8 天，優先選快艇島和 D8 可銜接返台的航班。',eat:'到店前查特色餐廳是否需訂位、酒水與房內迷你吧是否包含。',stay:'選同一間度假村；快艇島可比較 Centara Ras Fushi、OBLU SELECT Lobigili 或 Sun Siyam Olhuveli。',links:[['Visit Maldives','https://visitmaldives.com/'],['移民局旅客申報','https://imuga.immigration.gov.mv/']],plan:[
-'飛機／轉機｜桃園出發｜選能在 D2 接上島接駁的班次；若 D1 先抵 MLE，可在機場附近過夜但另計。',
+'飛機／轉機｜桃園出發｜選能在 D2 能接上島的班次；若 D1 先抵 MLE，可在機場附近過夜但另計。',
 '沙灘屋｜抵達與上島｜接快艇後入住；不約不可退費活動，先散步熟悉島上設施。',
 '沙灘屋｜房礁浮潛｜選飯店導覽、先確認潮汐及安全區；下午泳池或睡午覺。',
 '水上屋｜島內換房｜寄放行李、午餐後入住，這天不出島；晚餐選有景觀的餐廳。',
@@ -41,7 +41,7 @@ const trips=[
 'Trou aux Biches｜鹿島一日｜早上包車到東岸搭船，天候不佳改植物園與午餐。',
 '飛機／轉機｜回 MRU｜視航班決定是否吃完午餐再離開；不要當天排出海。',
 '抵台｜桃園到家｜實際是否跨到 D11 依轉機組合。']},
-{id:'greece',n:'希臘',en:'Greece',type:'歐洲慢遊',days:12,season:'5–6、9 月',cost:'13–25',flight:'28,000–50,000',room:'5,000–10,000',food:'1,800–3,200',route:'ATH · 雅典 2 晚 · 聖托里尼 4 晚 · 米洛斯 3 晚 · 雅典 1 晚 · TPE',color:'#4275a2',icon:'waves',pitch:'在聖托里尼住懸崖飯店，在米洛斯把一天留給海。',book:'定好島間交通再訂不可退款房。優先查 JTR→米洛斯渡輪與米洛斯→ATH 航班；D11 保留在雅典過夜。',check:'島際班次有季節性，強風可取消。若聖托里尼直達米洛斯不合適，選能保證銜接的日期或改經雅典；保留可取消住宿。',eat:'雅典吃 souvlaki，聖托里尼安排一餐看夕陽，米洛斯吃港邊海鮮。',stay:'雅典住 Plaka／Syntagma，聖托里尼選 Imerovigli 看景，米洛斯住 Adamas 接駁方便。',links:[['希臘觀光局','https://www.visitgreece.gr/'],['SeaJets 渡輪','https://www.seajets.com/'],['Aegean Airlines','https://en.aegeanair.com/']],plan:[
+{id:'greece',n:'希臘',en:'Greece',type:'歐洲慢遊',days:12,season:'5–6、9 月',cost:'13–25',flight:'28,000–50,000',room:'5,000–10,000',food:'1,800–3,200',route:'ATH · 雅典 2 晚 · 聖托里尼 4 晚 · 米洛斯 3 晚 · 雅典 1 晚 · ATH 起飛',color:'#4275a2',icon:'waves',pitch:'在聖托里尼住懸崖飯店，在米洛斯把一天留給海。',book:'定好島間交通再訂不可退款房。優先查 JTR→米洛斯渡輪與米洛斯→ATH 航班；D11 保留在雅典過夜。',check:'島際班次有季節性，強風可取消。若聖托里尼直達米洛斯不合適，改日期或經雅典重排；保留可取消住宿。',eat:'雅典吃 souvlaki，聖托里尼安排一餐看夕陽，米洛斯吃港邊海鮮。',stay:'雅典住 Plaka／Syntagma，聖托里尼選 Imerovigli 看景，米洛斯住 Adamas 接駁方便。',links:[['希臘觀光局','https://www.visitgreece.gr/'],['SeaJets 渡輪','https://www.seajets.com/'],['Aegean Airlines','https://en.aegeanair.com/']],plan:[
 '飛機｜桃園出發｜以 D2 抵達雅典的班次規劃。',
 '雅典｜落地慢走｜寄放行李、Plaka 及 Monastiraki，晚上早睡。',
 '雅典｜衛城日｜清早衛城，午後衛城博物館，留時間吃希臘小菜。',

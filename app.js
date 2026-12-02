@@ -34,10 +34,22 @@ function show(id,focus=false){
  const t=trips.find(t=>t.id===id);if(!t)return;current=t;
  if(type!=='全部'&&type!==t.type)type='全部';renderCards();
  const facts=[['推薦月份',t.season],['雙人總預算',t.cost+' 萬'],['單人機票',amtText(t.flight)],['雙人住宿／晚',amtText(t.room)]];
- const daily=t.plan.map((raw,i)=>{const [stay,title,copy]=raw.split('｜');return '<div class="day"><div class="tag">D'+(i+1)+'</div><div><h4>'+esc(title)+'<small>住宿地／移動：'+esc(stay)+'</small></h4><p>'+esc(copy)+'</p></div></div>';}).join('');
+ const daily=t.plan.map((raw,i)=>{
+   const [stay,title,copy]=raw.split('｜');
+   const [fine,places,sources]=fieldNotes[t.id][i].split('|');
+   const maps=places?places.split(';').map(place=>['地圖：'+place,'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place)]):[];
+   const refs=sources?sources.split(',').map(code=>official[code]):[];
+   const nav=[...maps,...refs].map(([label,url])=>'<a class="day-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>').join('');
+   const day='D'+(i+1);
+   return '<div class="day" id="'+esc(t.id)+'-d'+(i+1)+'"><div class="tag">'+day+'</div><div><h4>'+esc(title)+'<small>住宿地／移動：'+esc(stay)+'</small></h4><p>'+esc(copy)+'</p><details class="day-more"><summary aria-label="'+day+' '+esc(title)+'：當天細節與連結">當天細節'+(nav?'與連結':'')+'</summary><p>'+esc(fine)+'</p>'+(nav?'<nav aria-label="'+day+' 景點與官方連結" class="day-links">'+nav+'</nav>':'')+'</details></div></div>';
+ }).join('');
  const links=[...t.links,...(sourceExtras[t.id]??[])].map(([label,url])=>'<li><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a></li>').join('');
- $('itinerary').innerHTML='<div class="route-head"><span class="eyebrow">'+esc(t.en)+' / '+esc(t.type)+'</span><h2>'+esc(t.n)+' · '+t.days+' 天</h2><p>'+esc(t.pitch)+'</p><p class="path">'+esc(t.route)+'</p><div class="fact-grid">'+facts.map(([a,b])=>'<div class="fact"><small>'+esc(a)+'</small><b>'+esc(b)+'</b></div>').join('')+'</div></div><div class="it-grid"><div class="daily"><h3>每天怎麼走</h3>'+daily+'</div><aside class="sidebar"><h3>訂房與出發前</h3><h4>先訂什麼</h4><p>'+esc(t.book)+'</p><h4>住哪個區</h4><p>'+esc(t.stay)+'</p><h4>怎麼吃</h4><p>'+esc(t.eat)+' 雙人每日：'+esc(amtText(t.food))+'。</p><h4>交通、天候與備案</h4><p>'+esc(t.check)+'</p><h4>官方查詢</h4><ul>'+links+'</ul><p><a href="#budget" id="jumpCalc">算這條路線的預算</a></p></aside></div>';
+ $('itinerary').innerHTML='<div class="route-head"><span class="eyebrow">'+esc(t.en)+' / '+esc(t.type)+'</span><h2>'+esc(t.n)+' · '+t.days+' 天</h2><p>'+esc(t.pitch)+'</p><p class="path">'+esc(t.route)+'</p><div class="fact-grid">'+facts.map(([a,b])=>'<div class="fact"><small>'+esc(a)+'</small><b>'+esc(b)+'</b></div>').join('')+'</div></div><div class="it-grid"><div class="daily"><div class="daily-top"><h3>每天怎麼走</h3><button type="button" class="toggle-days" id="toggleDays">展開全部</button></div><p class="daily-tip">地圖連結用來定位，票價、班次與開放時間以官方頁為準。</p>'+daily+'</div><aside class="sidebar"><h3>訂房與出發前</h3><h4>下訂前先確認</h4><p>'+esc(tripAudit[t.id])+'</p><h4>先訂什麼</h4><p>'+esc(t.book)+'</p><h4>住哪個區</h4><p>'+esc(t.stay)+'</p><h4>怎麼吃</h4><p>'+esc(t.eat)+' 雙人每日：'+esc(amtText(t.food))+'。</p><h4>交通、天候與備案</h4><p>'+esc(t.check)+'</p><h4>官方查詢</h4><ul>'+links+'</ul><p><a href="#budget" id="jumpCalc">算這條路線的預算</a></p></aside></div>';
  $('jumpCalc').addEventListener('click',()=>setBudget(t.id));
+ const toggler=$('toggleDays'), entries=[...$('itinerary').querySelectorAll('.day-more')];
+ const sync=()=>{toggler.textContent=entries.every(el=>el.open)?'收合全部':'展開全部';};
+ toggler.addEventListener('click',()=>{const open=!entries.every(el=>el.open); entries.forEach(el=>el.open=open); sync();});
+ entries.forEach(el=>el.addEventListener('toggle',sync));
  if(focus){history.replaceState(null,'','#'+t.id);$('itinerary').focus({preventScroll:true});$('itinerary').scrollIntoView();}
 }
 function amtText(x){return /^\d/.test(x)?'NT$ '+x:x}
