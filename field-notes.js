@@ -33,6 +33,7 @@ const official={
  ring:['Visit Iceland：環島路線','https://www.visiticeland.com/article/the-ring-road/'],
  parks:['阿根廷國家公園：Los Glaciares','https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares'],
  chalten:['阿根廷觀光局：El Chaltén','https://www.argentina.travel/actividades/el-chalten'],
+ fitzMap:['El Chaltén 官方步道圖（距離、時間與爬升）','https://elchalten.tur.ar/wp-content/uploads/2026/01/MAPA-TURISMO-DIGITAL.pdf#page=1'],
  hours:['國家公園：交通與開放時間','https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0'],
  argAir:['Aerolíneas Argentinas 航班','https://www.aerolineas.com.ar/'],
  fuego:['火地島國家公園','https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego'],
@@ -159,8 +160,8 @@ argentina:[
 '想看冰川崩落就把時間留給觀景步道，遊船另查登船點；要上冰川才找正式業者，看年齡及體力規定。|Pasarelas Glaciar Perito Moreno Argentina;Puerto Bajo de las Sombras El Calafate|parks,hours',
 '風雨導致前一天取消才補冰川；不補可選 Laguna Nimez 半日，再買進山路上的食物。|Laguna Nimez Reserve El Calafate|parks',
 '巴士站先對上車點與行李規則。入住後若風小走短線，若隔天是健行主日就留體力。|Terminal de Omnibus El Calafate;Mirador de los Condores El Chalten|chalten',
-'清晨查風與降水，給自己固定折返時間。最後上坡不適合就停 Laguna Capri，不把長線視為必打卡。|Laguna de los Tres Trailhead El Chalten;Laguna Capri El Chalten|chalten,parks',
-'沒補前一天才走 Laguna Torre 或短折返；想休息可直接留咖啡館並確認翌日巴士。|Laguna Torre Trailhead El Chalten|chalten',
+'兩版都從 El Chaltén 鎮北 Av. San Martín 盡頭的 Portal Base Fitz Roy 徒步出發。依鎮上官方圖，Capri 單程約 4 公里／1 小時 45 分；三湖單程約 10 公里／4 小時，末段陡升。Capri 是前段岔路的短版終點，不是到了最後陡坡才轉去的備案。請用登山口導航，兩個湖都不是開車可達的地點。|Portal Base Fitz Roy Avenida San Martin El Chalten;Laguna Capri El Chalten;Laguna de los Tres El Chalten|fitzMap,parks',
+'若 D9 因天候沒走成，先留給 Fitz Roy。若已完成，Laguna Torre 是另一條步道，依體力只走到觀景點也可以。|Laguna Torre Trailhead El Chalten|chalten',
 '先查 FTE→USH 是否真的有直飛，且接駁能在報到前到。若沒有合適組合，加一天經首都，不賭跨機場短接。|El Calafate Airport FTE;Ushuaia Airport USH|argAir',
 '有接送的半日團較輕鬆；如果自訂交通，先核對進出園方式。海邊步道與世界盡頭火車擇主。|Tierra del Fuego National Park Ushuaia;Tren del Fin del Mundo Ushuaia|fuego',
 '提前看船班、報到碼頭和海況退改。取消就去海事博物館，港邊散步不另外包遠程車。|Puerto Turistico Ushuaia;Museo Maritimo de Ushuaia|',
@@ -194,6 +195,6 @@ greece:'先用實際船班鎖住 D8；無直達船就改出發日或經雅典重
 italy:'實際訂 12 晚，兩段短租車。沒有合適的異地還車就調整路線或用接駁，別讓租車點綁死入住時間。',
 nz:'行程塞車與天候緩衝放在落地基督城、峽灣及返程前晚。CHC 和 ZQN 不同機場，異地租還車費要另確認。',
 iceland:'D2–D11 共 10 晚。夏季環島版，斯奈山是第一個可刪選項；冬季不要直接套這條環島。',
-argentina:'D2–D14 共 13 晚。國內線的關鍵是 D11 的 FTE→USH；若沒有好班次，17 天並非保證可完成。',
+argentina:'D2–D14 共 13 晚，其中烏斯懷亞（Ushuaia）連住 3 晚（D11–D13）。先核對 D11 的 FTE→USH；若要經首都中轉，建議多留一天，不壓縮烏斯懷亞的兩個完整遊玩日。',
 'south-africa':'開普敦與酒鄉共七晚，Lodge 三晚，JNB 或轉機城市一晚。Safari 的餐食已含才不重複估。'
 };
